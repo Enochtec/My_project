@@ -1,6 +1,6 @@
 CREATE DATABASE qr_access_control;
 
--- Connect to qr_access_control database before running the statements below.
+
 
 CREATE TABLE IF NOT EXISTS users (
   id SERIAL PRIMARY KEY,
